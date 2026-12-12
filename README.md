@@ -1,7 +1,7 @@
 
 # 📈 Paper Trading Simulation - Finance Club, IIIT Vadodara 
 
-Welcome to the official repository for the **Paper Trading Simulation** conducted by the **Finance Club of IIITV-ICD**! This project was created to give students a hands-on experience in trading and investment strategies using a virtual stock market environment.
+Welcome to the official repository for the **Paper Trading Simulation** conducted by the **Finance Club of IIIT Vadodara **! This project was created to give students a hands-on experience in trading and investment strategies using a virtual stock market environment.
 
 ---
 
